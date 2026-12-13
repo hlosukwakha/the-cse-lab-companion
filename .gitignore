@@ -1,0 +1,13 @@
+# Generated files and local credentials
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.pem
+*.key
+*.tfstate
+*.tfstate.*
+site/
